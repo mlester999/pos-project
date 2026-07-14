@@ -1,9 +1,11 @@
 # Deployment and Environment Architecture
 
-**Phase:** 0.5 — Scope-locked  
+**Phase:** 1 — Foundation implemented; hosted apply still owner-gated  
 **App host:** Vercel  
 **Backend:** Supabase (Auth + PostgreSQL + RLS)  
 **Client:** J & J LIM Business Center (single business)
+
+**Operational setup for Phase 1:** see `docs/PHASE1_SETUP.md` (env vars, migrations, bootstrap CLI).
 
 ---
 

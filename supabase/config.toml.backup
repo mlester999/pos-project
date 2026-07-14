@@ -1,0 +1,28 @@
+# Supabase local configuration (Phase 1)
+# Docs: https://supabase.com/docs/guides/cli/config
+
+[project]
+id = "pos-project"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+# Public signup must remain disabled for this POS.
+enable_signup = false
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000"]
+
+[auth.email]
+enable_signup = false
+enable_confirmations = false

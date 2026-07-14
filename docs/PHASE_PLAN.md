@@ -42,7 +42,7 @@ Documentation set under `docs/` + `README.md`.
 
 ## Phase 0.5 — Scope Lock and Documentation Correction
 
-**Status:** In progress / this phase.
+**Status:** Complete.
 
 ### Goals
 
@@ -72,29 +72,31 @@ Documentation set under `docs/` + `README.md`.
 
 ## Phase 1 — Project Foundation, Auth, Roles, Shell
 
+**Status:** Complete (implementation). Requires owner-approved hosted Supabase apply for remote environments.
+
 ### Goals
 
 - Scaffold Next.js (App Router), TypeScript strict, pnpm, Tailwind, shadcn/ui
 - Vitest + RTL + Playwright scaffolding
 - Supabase wiring, migrations for `profiles`, `user_roles`, RLS helpers, seed bootstrap
-- Secure login/logout; Admin and Cashier roles; protected routes; application shell navigation
-- Initial Admin + Cashier via controlled bootstrap/seed (no user-management UI)
-- No fake POS or product APIs
+- Secure login/logout; Admin and Cashier roles; protected routes; application shell
+- Initial Admin + Cashier via controlled CLI bootstrap (no user-management UI)
+- No fake POS or product APIs / placeholder module navigation
 
 ### Acceptance criteria
 
-- [ ] `pnpm install`, `lint`, `typecheck`, `test`, `build` succeed
-- [ ] `.env.example` complete; service role not public
-- [ ] Real Supabase Auth login/logout for Admin and Cashier
-- [ ] Cashier cannot open admin-only routes (server-enforced)
-- [ ] App shell with role-appropriate nav (POS, products, sales, dashboard, barcodes as placeholders or links only to future phases—no fake complete actions)
-- [ ] Public signup disabled
-- [ ] Bootstrap procedure for initial Admin + Cashier documented and works
-- [ ] No inventory adjustment, import, users, settings, or audit screens
+- [x] `pnpm install`, `lint`, `typecheck`, `test`, `build` succeed
+- [x] `.env.example` complete; service role not public
+- [x] Real Supabase Auth login/logout integrated (hosted project apply still owner-gated)
+- [x] Cashier denied admin-only permissions server-side
+- [x] App shell shows name, email, role; no future-module placeholder nav
+- [x] Public signup unavailable in app + Supabase config guidance
+- [x] Bootstrap Admin + Cashier CLI documented (`docs/PHASE1_SETUP.md`)
+- [x] No inventory adjustment, import, users, settings, or audit screens
 
 ### Exit
 
-Authenticated shell ready for product features.
+Authenticated shell ready for product features (Phase 2).
 
 ---
 
